@@ -6,3 +6,4 @@ Here is a list of third-party Extensions for Spock:
 * [spock-override](https://github.com/thecodesmith/spock-override-extension) - Override or ignore inherited Spock feature methods 
 * [spock-scope-extension](https://github.com/mkutz/spock-scope-extension) - an extension to mark tests as belonging to a (set of) scopes (e.g. a global feature or a major aspect of the application) 
 * [temp-directory](https://github.com/robfletcher/spock-extensions) - manages temporary directories for tests
+* [spock-genesis](https://github.com/Bijnagte/spock-genesis) - Mostly lazy data generators for property based testing using the Spock test framework 
