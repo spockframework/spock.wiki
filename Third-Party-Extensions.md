@@ -8,3 +8,4 @@ Here is a list of third-party Extensions for Spock:
 * [temp-directory](https://github.com/robfletcher/spock-extensions) - manages temporary directories for tests
 * [spock-genesis](https://github.com/Bijnagte/spock-genesis) - Mostly lazy data generators for property based testing using the Spock test framework 
 * [arquillian-testrunner-spock](https://github.com/arquillian/arquillian-testrunner-spock) - The Spock Arquillian Extension opens up for the beauty of Spock tests running in-container using Arquillian with full EJB, Resource and CDI injection.
+* [Testcontainers Spock](https://www.testcontainers.org/test_framework_integration/spock/) extension for [Testcontainers library](https://www.testcontainers.org), which allows to use Docker containers inside of Spock tests.
