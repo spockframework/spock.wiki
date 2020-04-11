@@ -1,7 +1,7 @@
 Here is a list of third-party Extensions for Spock:
 
 * [spock-subjects-collaborators-extension](https://github.com/marcingrzejszczak/spock-subjects-collaborators-extension) - Collaborator injection to Subjects
-* [spock-global-unroll](https://github.com/szpak/spock-global-unroll) - automatically enables parametrized tests unrolling in the whole project
+* [spock-global-unroll](https://github.com/szpak/spock-global-unroll) - automatically enables parametrized tests unrolling in the whole project (superseded in Spock 2.0 by unrolling enabled by default)
 * [spock-retry](https://github.com/anotherchrisberry/spock-retry) - retry failed tests (superseded by `@Retry` in Spock 1.2)
 * [spock-override](https://github.com/thecodesmith/spock-override-extension) - Override or ignore inherited Spock feature methods 
 * [spock-scope-extension](https://github.com/mkutz/spock-scope-extension) - an extension to mark tests as belonging to a (set of) scopes (e.g. a global feature or a major aspect of the application) 
