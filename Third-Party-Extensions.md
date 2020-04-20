@@ -1,5 +1,6 @@
 Here is a list of third-party Extensions for Spock:
 
+* [spock-spring-dubbo-extension](https://github.com/zhangfanghui8/spock-spring-dubbo-extension) - Solve the problem that the member variables of the Java class containing the annotation @reference cannot be mocked.[PR#1141](https://github.com/spockframework/spock/pull/1141)
 * [spock-subjects-collaborators-extension](https://github.com/marcingrzejszczak/spock-subjects-collaborators-extension) - Collaborator injection to Subjects
 * [spock-global-unroll](https://github.com/szpak/spock-global-unroll) - automatically enables parametrized tests unrolling in the whole project (superseded in Spock 2.0 by unrolling enabled by default)
 * [spock-retry](https://github.com/anotherchrisberry/spock-retry) - retry failed tests (superseded by `@Retry` in Spock 1.2)
@@ -13,4 +14,3 @@ Here is a list of third-party Extensions for Spock:
 * [spock-thenclose-extension](https://gitlab.com/mwhipple/spock-thenclose-extension) An extension for Spock which allows running some code implicitly at the end of a feature
 * [spock-screen-recorder](https://github.com/iskrenyp/spock-goodies/tree/master/spock-screen-recorder) - allows to record video of your test execution. A common use case for this lib is when Spock is glued with Geb for an E2E functional testing suit.
 * [spock-slack-reporter](https://github.com/iskrenyp/spock-goodies/tree/master/spock-slack-reporter) - allows to notify team mates on Slack after each test run
-* [spock-spring-dubbo-extension](https://github.com/zhangfanghui8/spock-spring-dubbo-extension) - Solve the problem that the member variables of the Java class containing the annotation @reference cannot be mocked
