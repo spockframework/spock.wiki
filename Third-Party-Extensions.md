@@ -14,3 +14,4 @@ Here is a list of third-party Extensions for Spock:
 * [spock-thenclose-extension](https://gitlab.com/mwhipple/spock-thenclose-extension) An extension for Spock which allows running some code implicitly at the end of a feature
 * [spock-screen-recorder](https://github.com/iskrenyp/spock-goodies/tree/master/spock-screen-recorder) - allows to record video of your test execution. A common use case for this lib is when Spock is glued with Geb for an E2E functional testing suit.
 * [spock-slack-reporter](https://github.com/iskrenyp/spock-goodies/tree/master/spock-slack-reporter) - allows to notify team mates on Slack after each test run
+* [spock-deepmock](https://github.com/joke/spock-deepmock) Deep mocking for nested objects. `DeepMock()` and `GroovyDeepMock()`.
