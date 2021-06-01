@@ -18,3 +18,4 @@ Here is a list of third-party Extensions for Spock:
 * [spock-outputcapture](https://github.com/joke/spock-outputcapture) Captures the Output of System.out and System.err. `@OutputCapture localLogs` or `@Shared @OutputCapture globalLogs`.
 * [spock-mockable](https://github.com/joke/spock-mockable) Make private/final methods/classes from java mockable via byte-buddy.
 * [spock-order-extension](https://github.com/1and1/spock-order-extension) Gives the opportunity to define the order between specs and its parent.
+* [tapestry-spock](https://github.com/apache/tapestry-5/tree/master/tapestry-spock) Provides support for Tapestry injections in Spock specifications.
