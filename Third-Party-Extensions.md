@@ -2,11 +2,11 @@ Here is a list of third-party Extensions for Spock:
 
 * [spock-spring-dubbo-extension](https://github.com/zhangfanghui8/spock-spring-dubbo-extension) - Solve the problem that the member variables of the Java class containing the annotation @reference cannot be mocked.[PR#1141](https://github.com/spockframework/spock/pull/1141)
 * [spock-subjects-collaborators-extension](https://github.com/marcingrzejszczak/spock-subjects-collaborators-extension) - Collaborator injection to Subjects
-* [spock-global-unroll](https://github.com/szpak/spock-global-unroll) - automatically enables parametrized tests unrolling in the whole project (superseded in Spock 2.0 by unrolling enabled by default)
-* [spock-retry](https://github.com/anotherchrisberry/spock-retry) - retry failed tests (superseded by `@Retry` in Spock 1.2)
+* ~~[spock-global-unroll](https://github.com/szpak/spock-global-unroll) - automatically enables parametrized tests unrolling in the whole project~~ (superseded in Spock 2.0 by unrolling enabled by default)
+* ~~[spock-retry](https://github.com/anotherchrisberry/spock-retry) - retry failed tests~~ (superseded by `@Retry` in Spock 1.2)
 * [spock-override](https://github.com/thecodesmith/spock-override-extension) - Override or ignore inherited Spock feature methods 
 * [spock-scope-extension](https://github.com/mkutz/spock-scope-extension) - an extension to mark tests as belonging to a (set of) scopes (e.g. a global feature or a major aspect of the application) 
-* [temp-directory](https://github.com/robfletcher/spock-extensions) - manages temporary directories for tests
+* ~~[temp-directory](https://github.com/robfletcher/spock-extensions) - manages temporary directories for tests~~ (superseded in Spock 2.0 by built-in `@TempDir` extension)
 * [spock-genesis](https://github.com/Bijnagte/spock-genesis) - Mostly lazy data generators for property based testing using the Spock test framework 
 * [arquillian-testrunner-spock](https://github.com/arquillian/arquillian-testrunner-spock) - The Spock Arquillian Extension opens up for the beauty of Spock tests running in-container using Arquillian with full EJB, Resource and CDI injection.
 * [Testcontainers Spock](https://www.testcontainers.org/test_framework_integration/spock/) extension for [Testcontainers library](https://www.testcontainers.org), which allows to use Docker containers inside of Spock tests.
