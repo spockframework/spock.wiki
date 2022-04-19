@@ -19,3 +19,4 @@ Here is a list of third-party Extensions for Spock:
 * [spock-mockable](https://github.com/joke/spock-mockable) Make private/final methods/classes from java mockable via byte-buddy.
 * [spock-order-extension](https://github.com/1and1/spock-order-extension) Gives the opportunity to define the order between specs and its parent.
 * [tapestry-spock](https://github.com/apache/tapestry-5/tree/master/tapestry-spock) Provides support for Tapestry injections in Spock specifications.
+* [spock-junit5](https://github.com/xvik/spock-junit5) Provides JUnit 5 (jupiter) extensions support for Spock (2): allows using junit 5 extension in spock (like it was with junit 4 rules in spock 1).
