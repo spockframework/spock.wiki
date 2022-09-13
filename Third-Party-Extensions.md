@@ -1,9 +1,15 @@
-## Here is a list of third-party Extensions for Spock:
+# A list of third-party Extensions for Spock:
 
-* [spock-junit5](https://github.com/xvik/spock-junit5) Provides JUnit 5 (jupiter) extensions support for Spock (2): allows using junit 5 extension in spock (like it was with junit 4 rules in spock 1).
+## Mocking
+
 * [spock-mockable](https://github.com/joke/spock-mockable) Make private/final methods/classes from java mockable via byte-buddy.
-* [spock-spring-dubbo-extension](https://github.com/zhangfanghui8/spock-spring-dubbo-extension) - Solve the problem that the member variables of the Java class containing the annotation @reference cannot be mocked.[PR#1141](https://github.com/spockframework/spock/pull/1141)
+* [spock-mockfree](https://github.com/sayweee/spock-mockfree) Enable mocking for private/final/static methods, final classes, and final fields.
+* [spock-deepmock](https://github.com/joke/spock-deepmock) Deep mocking for nested objects. `DeepMock()` and `GroovyDeepMock()`.
 * [spock-subjects-collaborators-extension](https://github.com/marcingrzejszczak/spock-subjects-collaborators-extension) - Collaborator injection to Subjects
+
+## Miscellaneous
+* [spock-junit5](https://github.com/xvik/spock-junit5) Provides JUnit 5 (jupiter) extensions support for Spock (2): allows using junit 5 extension in spock (like it was with junit 4 rules in spock 1).
+* [spock-spring-dubbo-extension](https://github.com/zhangfanghui8/spock-spring-dubbo-extension) - Solve the problem that the member variables of the Java class containing the annotation @reference cannot be mocked.[PR#1141](https://github.com/spockframework/spock/pull/1141)
 * [spock-override](https://github.com/thecodesmith/spock-override-extension) - Override or ignore inherited Spock feature methods 
 * [spock-scope-extension](https://github.com/mkutz/spock-scope-extension) - an extension to mark tests as belonging to a (set of) scopes (e.g. a global feature or a major aspect of the application) 
 * [spock-genesis](https://github.com/Bijnagte/spock-genesis) - Mostly lazy data generators for property based testing using the Spock test framework 
@@ -13,7 +19,6 @@
 * [spock-thenclose-extension](https://gitlab.com/mwhipple/spock-thenclose-extension) An extension for Spock which allows running some code implicitly at the end of a feature
 * [spock-screen-recorder](https://github.com/iskrenyp/spock-goodies/tree/master/spock-screen-recorder) - allows to record video of your test execution. A common use case for this lib is when Spock is glued with Geb for an E2E functional testing suit.
 * [spock-slack-reporter](https://github.com/iskrenyp/spock-goodies/tree/master/spock-slack-reporter) - allows to notify team mates on Slack after each test run
-* [spock-deepmock](https://github.com/joke/spock-deepmock) Deep mocking for nested objects. `DeepMock()` and `GroovyDeepMock()`.
 * [spock-outputcapture](https://github.com/joke/spock-outputcapture) Captures the Output of System.out and System.err. `@OutputCapture localLogs` or `@Shared @OutputCapture globalLogs`.
 * [spock-order-extension](https://github.com/1and1/spock-order-extension) Gives the opportunity to define the order between specs and its parent.
 * [tapestry-spock](https://github.com/apache/tapestry-5/tree/master/tapestry-spock) Provides support for Tapestry injections in Spock specifications.
