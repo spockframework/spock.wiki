@@ -22,6 +22,7 @@
 * [spock-outputcapture](https://github.com/joke/spock-outputcapture) Captures the Output of System.out and System.err. `@OutputCapture localLogs` or `@Shared @OutputCapture globalLogs`.
 * [spock-order-extension](https://github.com/1and1/spock-order-extension) Gives the opportunity to define the order between specs and its parent.
 * [tapestry-spock](https://github.com/apache/tapestry-5/tree/master/tapestry-spock) Provides support for Tapestry injections in Spock specifications.
+* [spock-ignoreuntil](https://github.com/timyates/spock-ignoreuntil) This library adds an new Spock annotation `@IgnoreUntil` that requires a UTC date up to 30 days in the future. After that time, by default, it will fail the build...
 
 
 ***
