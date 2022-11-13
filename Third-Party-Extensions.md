@@ -2,7 +2,7 @@
 
 ## Mocking
 
-* [spock-mockable](https://github.com/joke/spock-mockable) Make private/final methods/classes from java mockable via byte-buddy.
+* [spock-mockable](https://github.com/joke/spock-mockable) Make private/final/static methods/classes from java mockable via byte-buddy.
 * [spock-mockfree](https://github.com/sayweee/spock-mockfree) Enable mocking for private/final/static methods, final classes, and final fields.
 * [spock-deepmock](https://github.com/joke/spock-deepmock) Deep mocking for nested objects. `DeepMock()` and `GroovyDeepMock()`.
 * [spock-subjects-collaborators-extension](https://github.com/marcingrzejszczak/spock-subjects-collaborators-extension) - Collaborator injection to Subjects
