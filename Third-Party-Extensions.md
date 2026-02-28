@@ -9,7 +9,7 @@
 
 ## Miscellaneous
 * [weld-spock](https://github.com/weld/weld-testing/tree/master/spock) The primary goal of this project is to provide simple and fast tools for CDI unit/component testing. 
-* [spock-junit5](https://github.com/xvik/spock-junit5) Provides JUnit 5 (jupiter) extensions support for Spock (2): allows using junit 5 extension in spock (like it was with junit 4 rules in spock 1).
+* [spock-junit5](https://github.com/xvik/spock-junit5) Provides JUnit 5/6 (Jupiter) extensions support for Spock (2): allows using JUnit 5/6 extension in Spock (like it was with JUnit 4 rules in Spock 1). For JUnit 6 the repository provides a separate artifact.
 * [spock-spring-dubbo-extension](https://github.com/zhangfanghui8/spock-spring-dubbo-extension) - Solve the problem that the member variables of the Java class containing the annotation @reference cannot be mocked.[PR#1141](https://github.com/spockframework/spock/pull/1141)
 * [spock-override](https://github.com/thecodesmith/spock-override-extension) - Override or ignore inherited Spock feature methods 
 * [spock-scope-extension](https://github.com/mkutz/spock-scope-extension) - an extension to mark tests as belonging to a (set of) scopes (e.g. a global feature or a major aspect of the application) 
